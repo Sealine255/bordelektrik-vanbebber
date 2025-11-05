@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bordelektrik van Bebber - Professioneller Meisterbetrieb für Bordelekrik, Gasprüfung und ALDE Heizsysteme </title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+            color: #333; 
+            line-height: 1.6;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            height: 140px;
+            width: auto;
+            max-width: 180px;
+            transition: 0.3s;
+        }
+
+        .logo:hover {
+            opacity: 0.8;
+        }
+        nav { 
+            background-color: #333; 
+            padding: 10px; 
+        }
+        nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0; 
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap;
+        }
+        nav li { 
+            margin: 0 15px; 
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        nav a:hover { 
+            color: #007bff; 
+        }
+        section { 
+            padding: 40px 20px; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        footer { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 10px; 
+            margin-top: 40px;
+        }
+       .hero {
+           background-color: #007bff;
+           color: white;
+           text-align: center;
+           padding: 0 20px 60px;
+       }
+
+       .hero-image {
+           width: 100%;
+           max-height: 600px;
+           overflow: hidden;
+           border-bottom: 5px solid white;
+       }
+
+       .hero-img {
+           width: 100%;
+           height: auto;
+           display: block;
+           object-fit: cover;
+       }
+
+       .hero-content {
+           padding: 40px 20px;
+           max-width: 800px;
+           margin: 0 auto;
+       }
+
+       .hero-content h2 {
+           font-size: 2.5rem;
+           margin-bottom: 15px;
+       }
+
+       .hero-content p {
+           font-size: 1.2rem;
+           margin-bottom: 25px;
+       }
+
+       .hero button {
+           background-color: white;
+           color: #007bff;
+           border: none;
+           padding: 12px 30px;
+           font-size: 18px;
+           border-radius: 5px;
+           cursor: pointer;
+           font-weight: bold;
+       }
+
+       .hero button:hover {
+           background-color: #f0f0f0;
+       }
+        .services { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 20px; 
+            margin-top: 20px;
+        }
+        .service-item { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+            text-align: center;
+        }
+        .service-item h3 { 
+            color: #007bff; 
+        }
+        form { 
+            max-width: 600px; 
+            margin: 0 auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        input, textarea { 
+            width: 100%; 
+            padding: 10px; 
+            margin: 10px 0; 
+            border: 1px solid #ddd; 
+            border-radius: 4px; 
+        }
+        button[type="submit"] { 
+            background-color: #007bff; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 4px; 
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+        <a href="#home">
+            <img src="Logo_Dennis_van_Bebber_white_small.png" alt="Dennis van Bebber e.U. Logo" class="logo">
+        </a>
+        <div class="header-text">
+            <h1>Dennis van Bebber e. U.</h1>
+            <p>Ihr zuverlässiger Partner für Bordelektrik, Gasprüfung und Alde-Heizsysteme in Wohnmobilen und Booten</p>
+        </div>
+    </div>
+  </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">Über uns</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home" class="hero">
+        <div class="hero-image">
+            <img src="Bild_Boot_Womo.png" alt="Boot & Wohnmobil" class="hero-img">
+        </div>
+        <div class="hero-content">
+            <h2>Willkommen bei Dennis van Bebber e. U.</h2>
+            <p>Starke Bordnetzelektrik, perfekte Wärme – damit Sie sich auf Sportbooten und in Wohnmobilen überall wie zuhause fühlen.<br>
+Wir kümmern uns um alles: Wartung, Reparatur und Installation – persönlich, schnell und professionell.</p>
+            <button onclick="document.getElementById('contact').scrollIntoView();">Jetzt Termin vereinbaren</button>
+        </div>
+    </section>
+    
+    <section id="services">
+        <h2>Unsere mobilen Services</h2>
+        <div class="services">
+            <div class="service-item">
+                <h3>Installation & Reparatur ihrer Bordelektrik</h3>
+                <p>Mobile Neuinstallation, Modernisierung der Elektrik und Einbau von Komponenten.</p>
+            </div>
+            <div class="service-item">
+                <h3>Gasprüfung</h3>
+                <p>Mobile Gasprüfung Vor-Ort G608 für Sportboote ab Dezember 2025</p>
+            </div>
+            <div class="service-item">
+                <h3>Alde Servicepartner</h3>
+                <p>Mobile Neuinstallation, Wartung oder Reparatur Ihrer Heizsysteme.Systemwasserwechsel mit dem Befüll- und Entlüftungsgerät von ALDE.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>Über uns</h2>
+        <p>Wir sind ein Mobiler Meisterbetrieb mit fairen Preisen. Qualität und Kundenzufriedenheit stehen bei uns an erster Stelle.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Kontaktieren Sie uns</h2>
+        <p>Adresse: Hauptstrasse 108a, 56220 Urmitz/Rhein<br>Telefon: 02630 9194104 | E-Mail: <a href="mailto:dennisvanbebber@aol.com">dennisvanbebber@aol.com</a> <br>Termine nach Vereinbarung</p>
+        
+    </section>
+ 
+    <!-- Impressum -->
+    <section id="impressum">
+        <h2>Impressum</h2>
+        <p><strong>Name und Anschrift des Unternehmens:</strong><br>Dennis van Bebber e.U.<br>Hauptstr. 108a<br>56220 Urmitz</p>
+        <p><strong>Rechtsform:</strong><br>Einzelunternehmen</p>
+        <p><strong>Vertretungsberechtigte Person:</strong><br>Dennis van Bebber</p>
+        <p><strong>Kontaktinformationen:</strong><br>E-Mail: <a href="mailto:dennisvanbebber@aol.com">dennisvanbebber@aol.com</a></p>
+    </section>
+
+    <!-- Datenschutz -->
+    <section id="datenschutz">
+        <h2>Datenschutzerklärung</h2>
+        <p>Wir nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Personenbezogene Daten werden nur erhoben, wenn Sie uns diese im Rahmen Ihrer Kontaktaufnahme freiwillig mitteilen.</p>
+        <p>Ihre Daten werden nicht an Dritte weitergegeben. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO (Vertragsanbahnung).</p>
+        <p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer Daten. Kontaktieren Sie uns dazu unter <a href="mailto:dennisvanbebber@aol.com">dennisvanbebber@aol.com</a>.</p>
+    </section>
+   
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2025 Dennis van Bebber e.U. Alle Rechte vorbehalten. 
+            | <a href="#impressum" style="color: white;">Impressum</a> 
+            | <a href="#datenschutz" style="color: white;">Datenschutz</a>
+        </p>
+    </footer>   
+ 
+
+</body>
+</html>
